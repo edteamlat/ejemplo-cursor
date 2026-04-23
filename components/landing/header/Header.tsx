@@ -1,45 +1,49 @@
+/* Creado: 2026-04-23 22:38:37 +0000 | Ultima modificacion: 2026-04-23 22:43:08 +0000 */
 import Link from "next/link";
 import { ArrowRight, Music2 } from "lucide-react";
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 border-b border-white/[0.08] bg-black/70 backdrop-blur-md supports-[backdrop-filter]:bg-black/50">
+    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/85 backdrop-blur-md supports-[backdrop-filter]:bg-white/70">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4 sm:h-16 sm:px-6 lg:px-8">
         <Link
-          className="group flex items-center gap-2.5 text-white transition hover:text-zinc-300"
+          className="group flex items-center gap-2.5 text-slate-950 transition hover:text-amber-700"
           href="/"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-md border border-white/10 bg-white/[0.04] transition group-hover:border-white/20 group-hover:bg-white/[0.08] sm:h-9 sm:w-9 sm:rounded-lg">
-            <Music2 className="h-4 w-4 text-white sm:h-[18px] sm:w-[18px]" aria-hidden />
+          <span className="flex h-8 w-8 items-center justify-center rounded-md border border-amber-200 bg-amber-50 transition group-hover:border-amber-300 group-hover:bg-amber-100 sm:h-9 sm:w-9 sm:rounded-lg">
+            <Music2
+              className="h-4 w-4 text-amber-600 sm:h-[18px] sm:w-[18px]"
+              aria-hidden
+            />
           </span>
           <span className="text-[15px] font-medium tracking-tight sm:text-base">
             Partitura
           </span>
         </Link>
         <nav
-          className="hidden items-center gap-1 text-sm text-zinc-400 md:flex"
+          className="hidden items-center gap-1 text-sm text-slate-600 md:flex"
           aria-label="Principal"
         >
           <a
-            className="rounded-md px-3 py-2 transition hover:bg-white/[0.06] hover:text-white"
+            className="rounded-md px-3 py-2 transition hover:bg-amber-50 hover:text-slate-950"
             href="#cancionero"
           >
             Cancionero
           </a>
           <a
-            className="rounded-md px-3 py-2 transition hover:bg-white/[0.06] hover:text-white"
+            className="rounded-md px-3 py-2 transition hover:bg-amber-50 hover:text-slate-950"
             href="#repertorios"
           >
             Canciones
           </a>
           <a
-            className="rounded-md px-3 py-2 transition hover:bg-white/[0.06] hover:text-white"
+            className="rounded-md px-3 py-2 transition hover:bg-amber-50 hover:text-slate-950"
             href="#comunidad"
           >
             Comunidad
           </a>
           <a
-            className="rounded-md px-3 py-2 transition hover:bg-white/[0.06] hover:text-white"
+            className="rounded-md px-3 py-2 transition hover:bg-amber-50 hover:text-slate-950"
             href="#planes"
           >
             Planes
@@ -47,13 +51,13 @@ export function Header() {
         </nav>
         <div className="flex items-center gap-2 sm:gap-3">
           <a
-            className="hidden rounded-full px-3 py-2 text-sm text-zinc-400 transition hover:bg-white/[0.06] hover:text-white sm:inline"
+            className="hidden rounded-full px-3 py-2 text-sm text-slate-600 transition hover:bg-amber-50 hover:text-slate-950 sm:inline"
             href="#acceso"
           >
             Ingresar
           </a>
           <a
-            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/15 bg-white px-4 text-sm font-medium text-black transition hover:bg-zinc-200 sm:h-10 sm:px-5"
+            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-amber-300 bg-amber-500 px-4 text-sm font-medium text-white transition hover:bg-amber-600 sm:h-10 sm:px-5"
             href="#comenzar"
           >
             Registrarse
