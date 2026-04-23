@@ -22,7 +22,7 @@ export function Header() {
             Cancionero
           </a>
           <a className="transition hover:text-amber-200" href="#repertorios">
-            Repertorios
+            Canciones
           </a>
           <a className="transition hover:text-amber-200" href="#comunidad">
             Comunidad
@@ -36,13 +36,13 @@ export function Header() {
             className="hidden rounded-lg px-3 py-2 text-sm font-medium text-zinc-300 transition hover:bg-white/5 hover:text-white sm:inline"
             href="#acceso"
           >
-            Iniciar sesión
+            Ingresar
           </a>
           <a
             className="inline-flex items-center gap-1.5 rounded-lg bg-amber-600 px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-amber-500/20 transition hover:bg-amber-400"
             href="#comenzar"
           >
-            Probar gratis
+            Registrarse
             <ArrowRight className="h-4 w-4" aria-hidden />
           </a>
         </div>

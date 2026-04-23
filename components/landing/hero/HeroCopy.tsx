@@ -34,7 +34,7 @@ export function HeroCopy() {
         className="scroll-mt-28 flex flex-col gap-3 sm:flex-row sm:items-center"
       >
         <a
-          className="inline-flex h-12 items-center justify-center gap-2 rounded-[12px] bg-[#fe0000] px-6 text-base font-semibold text-white shadow-[0px_20px_25px_0px_rgba(254,154,0,0.25),0px_8px_10px_0px_rgba(254,154,0,0.25)] transition hover:bg-[#ff1a1a]"
+          className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-amber-500 px-6 text-base font-semibold text-white shadow-xl shadow-amber-500/25 transition hover:bg-amber-400"
           href="#planes"
         >
           Crear cuenta gratis
