@@ -1,4 +1,4 @@
-// Creado: 2026-04-23 17:49:03 -04 | Ultima modificacion: 2026-04-23 17:49:03 -04
+// Creado: 2026-04-23 17:49:03 -04 | Ultima modificacion: 2026-04-23 22:43:08 +0000
 /**
  * Este componente muestra una cuenta regresiva para la pagina de contacto y deja claro que estara disponible el 25 de abril a las 8:00 p. m. (GMT-5), actualizando el tiempo restante cada segundo y mostrando un mensaje final cuando la fecha objetivo ya haya llegado.
  */
@@ -51,15 +51,15 @@ export function ContactCountdown() {
 
   return (
     <div className="mt-8 flex flex-col items-center gap-4">
-      <div className="flex items-start gap-2 text-sm text-zinc-400">
+      <div className="flex items-start gap-2 text-sm text-slate-600">
         <CalendarClock
-          className="mt-0.5 h-4 w-4 shrink-0 text-zinc-500"
+          className="mt-0.5 h-4 w-4 shrink-0 text-amber-600"
           aria-hidden
         />
         <p className="leading-snug">
           {CONTACT_PAGE_AVAILABLE_LINE}
           {remaining?.isPast ? (
-            <span className="ml-1 font-medium text-white">
+            <span className="ml-1 font-medium text-slate-950">
               Esta pagina ya esta disponible.
             </span>
           ) : null}

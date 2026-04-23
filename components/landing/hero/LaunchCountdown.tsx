@@ -1,3 +1,4 @@
+/* Creado: 2026-04-23 22:38:37 +0000 | Ultima modificacion: 2026-04-23 22:43:08 +0000 */
 "use client";
 
 import { CalendarClock } from "lucide-react";
@@ -37,15 +38,15 @@ export function LaunchCountdown() {
 
   return (
     <div className="flex max-w-xl flex-col gap-4">
-      <div className="flex items-start gap-2 text-sm text-zinc-400">
+      <div className="flex items-start gap-2 text-sm text-slate-600">
         <CalendarClock
-          className="mt-0.5 h-4 w-4 shrink-0 text-zinc-500"
+          className="mt-0.5 h-4 w-4 shrink-0 text-amber-600"
           aria-hidden
         />
         <p className="leading-snug">
           {HERO_LAUNCH_INFO_LINE}
           {remaining?.isPast ? (
-            <span className="ml-1 font-medium text-white">
+            <span className="ml-1 font-medium text-slate-900">
               — ¡Ya está disponible!
             </span>
           ) : null}
