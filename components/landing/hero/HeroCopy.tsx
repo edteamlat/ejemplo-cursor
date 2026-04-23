@@ -1,5 +1,4 @@
 import { LaunchCountdown } from "@/components/landing/hero/LaunchCountdown";
-import { shadowsIntoLight } from "@/lib/fonts";
 import {
   ArrowRight,
   Cloud,
@@ -11,17 +10,17 @@ import {
 export function HeroCopy() {
   return (
     <div className="flex flex-col gap-8">
-      <div className="inline-flex w-fit items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/5 px-3 py-1.5 text-xs font-medium text-amber-200/90">
-        <Sparkles className="h-3.5 w-3.5 text-amber-400" aria-hidden />
+      <div className="inline-flex w-fit items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs font-medium text-zinc-300">
+        <Sparkles className="h-3.5 w-3.5 text-zinc-400" aria-hidden />
         Cancionero colaborativo en la nube
       </div>
       <LaunchCountdown />
       <h1
         id="hero-title"
-        className={`${shadowsIntoLight.className} text-[42px] font-bold leading-[1.1] tracking-tight text-zinc-50`}
+        className="text-balance text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[3.25rem] lg:leading-[1.06]"
       >
         Tu música,{" "}
-        <span className="bg-gradient-to-r from-amber-100 via-amber-300 to-orange-300 bg-clip-text font-extrabold text-transparent">
+        <span className="bg-gradient-to-b from-white via-white to-zinc-500 bg-clip-text font-semibold text-transparent">
           siempre a la mano
         </span>
       </h1>
@@ -34,27 +33,27 @@ export function HeroCopy() {
         className="scroll-mt-28 flex flex-col gap-3 sm:flex-row sm:items-center"
       >
         <a
-          className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-amber-500 px-6 text-base font-semibold text-white shadow-xl shadow-amber-500/25 transition hover:bg-amber-400"
+          className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-white px-6 text-sm font-medium text-black transition hover:bg-zinc-200 sm:h-12 sm:text-base"
           href="#planes"
         >
           Crear cuenta gratis
           <ArrowRight className="h-5 w-5" aria-hidden />
         </a>
         <a
-          className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-zinc-700 bg-zinc-900/50 px-6 text-base font-medium text-zinc-200 backdrop-blur transition hover:border-amber-500/40 hover:bg-zinc-800/80"
+          className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-white/15 bg-transparent px-6 text-sm font-medium text-white transition hover:bg-white/[0.06] sm:h-12 sm:text-base"
           href="#demo"
         >
-          <Volume2 className="h-5 w-5 text-amber-400" aria-hidden />
+          <Volume2 className="h-5 w-5 text-zinc-400" aria-hidden />
           Ver demostración
         </a>
       </div>
       <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-zinc-500">
         <li className="flex items-center gap-2">
-          <ListMusic className="h-4 w-4 text-amber-500/80" aria-hidden />
+          <ListMusic className="h-4 w-4 text-zinc-500" aria-hidden />
           Acordes y letras con transposición
         </li>
         <li className="flex items-center gap-2">
-          <Cloud className="h-4 w-4 text-amber-500/80" aria-hidden />
+          <Cloud className="h-4 w-4 text-zinc-500" aria-hidden />
           Sincronización en tiempo real
         </li>
       </ul>

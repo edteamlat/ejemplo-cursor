@@ -2,15 +2,19 @@ export function HeroBackground() {
   return (
     <>
       <div
-        className="pointer-events-none absolute -left-1/4 top-0 h-[500px] w-[800px] rounded-full bg-amber-500/15 blur-3xl"
+        className="pointer-events-none absolute -left-[20%] -top-[30%] h-[min(90vw,720px)] w-[min(90vw,720px)] rounded-full bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.14),transparent_65%)] blur-3xl"
         aria-hidden
       />
       <div
-        className="pointer-events-none absolute -right-1/4 bottom-0 h-[400px] w-[600px] rounded-full bg-violet-600/10 blur-3xl"
+        className="pointer-events-none absolute -right-[25%] top-1/4 h-[min(70vw,560px)] w-[min(70vw,560px)] rounded-full bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.12),transparent_68%)] blur-3xl"
         aria-hidden
       />
       <div
-        className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,#18181b_1px,transparent_1px),linear-gradient(to_bottom,#18181b_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_110%)]"
+        className="pointer-events-none absolute bottom-0 left-1/2 h-[min(80vw,640px)] w-[min(100vw,900px)] -translate-x-1/2 translate-y-1/3 rounded-full bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.06),transparent_70%)] blur-3xl"
+        aria-hidden
+      />
+      <div
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_80%_55%_at_50%_-10%,#000_45%,transparent_100%)]"
         aria-hidden
       />
     </>

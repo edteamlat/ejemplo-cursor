@@ -3,43 +3,57 @@ import { ArrowRight, Music2 } from "lucide-react";
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 border-b border-amber-500/10 bg-zinc-950/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 border-b border-white/[0.08] bg-black/70 backdrop-blur-md supports-[backdrop-filter]:bg-black/50">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4 sm:h-16 sm:px-6 lg:px-8">
         <Link
-          className="group flex items-center gap-2.5 text-zinc-100 transition hover:text-amber-200"
+          className="group flex items-center gap-2.5 text-white transition hover:text-zinc-300"
           href="/"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-amber-400 to-orange-600 shadow-lg shadow-amber-500/25 transition group-hover:shadow-amber-500/40">
-            <Music2 className="h-5 w-5 text-zinc-950" aria-hidden />
+          <span className="flex h-8 w-8 items-center justify-center rounded-md border border-white/10 bg-white/[0.04] transition group-hover:border-white/20 group-hover:bg-white/[0.08] sm:h-9 sm:w-9 sm:rounded-lg">
+            <Music2 className="h-4 w-4 text-white sm:h-[18px] sm:w-[18px]" aria-hidden />
           </span>
-          <span className="text-lg font-semibold tracking-tight">Partitura</span>
+          <span className="text-[15px] font-medium tracking-tight sm:text-base">
+            Partitura
+          </span>
         </Link>
         <nav
-          className="hidden items-center gap-8 text-sm font-medium text-zinc-400 md:flex"
+          className="hidden items-center gap-1 text-sm text-zinc-400 md:flex"
           aria-label="Principal"
         >
-          <a className="transition hover:text-amber-200" href="#cancionero">
+          <a
+            className="rounded-md px-3 py-2 transition hover:bg-white/[0.06] hover:text-white"
+            href="#cancionero"
+          >
             Cancionero
           </a>
-          <a className="transition hover:text-amber-200" href="#repertorios">
+          <a
+            className="rounded-md px-3 py-2 transition hover:bg-white/[0.06] hover:text-white"
+            href="#repertorios"
+          >
             Canciones
           </a>
-          <a className="transition hover:text-amber-200" href="#comunidad">
+          <a
+            className="rounded-md px-3 py-2 transition hover:bg-white/[0.06] hover:text-white"
+            href="#comunidad"
+          >
             Comunidad
           </a>
-          <a className="transition hover:text-amber-200" href="#planes">
+          <a
+            className="rounded-md px-3 py-2 transition hover:bg-white/[0.06] hover:text-white"
+            href="#planes"
+          >
             Planes
           </a>
         </nav>
         <div className="flex items-center gap-2 sm:gap-3">
           <a
-            className="hidden rounded-lg px-3 py-2 text-sm font-medium text-zinc-300 transition hover:bg-white/5 hover:text-white sm:inline"
+            className="hidden rounded-full px-3 py-2 text-sm text-zinc-400 transition hover:bg-white/[0.06] hover:text-white sm:inline"
             href="#acceso"
           >
             Ingresar
           </a>
           <a
-            className="inline-flex items-center gap-1.5 rounded-lg bg-amber-600 px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-amber-500/20 transition hover:bg-amber-400"
+            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-white/15 bg-white px-4 text-sm font-medium text-black transition hover:bg-zinc-200 sm:h-10 sm:px-5"
             href="#comenzar"
           >
             Registrarse

@@ -37,15 +37,15 @@ export function LaunchCountdown() {
 
   return (
     <div className="flex max-w-xl flex-col gap-4">
-      <div className="flex items-start gap-2 text-sm text-zinc-300">
+      <div className="flex items-start gap-2 text-sm text-zinc-400">
         <CalendarClock
-          className="mt-0.5 h-4 w-4 shrink-0 text-amber-400/90"
+          className="mt-0.5 h-4 w-4 shrink-0 text-zinc-500"
           aria-hidden
         />
         <p className="leading-snug">
           {HERO_LAUNCH_INFO_LINE}
           {remaining?.isPast ? (
-            <span className="ml-1 font-medium text-amber-300">
+            <span className="ml-1 font-medium text-white">
               — ¡Ya está disponible!
             </span>
           ) : null}

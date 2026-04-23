@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+
+Siempre inicia TODOS los archivos con un comentario que indique el día y hora de creación del archivo y día y hora de su ultima modificación.
